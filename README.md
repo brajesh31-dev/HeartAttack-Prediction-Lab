@@ -11,6 +11,7 @@
   <a href="https://jupyter.org/"><img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter"></a>
   <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"></a>
   <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/Scope-Research%20only-475569?style=flat-square" alt="Research only">
 </p>
 
@@ -224,6 +225,10 @@ HeartAttack-Prediction-Lab/
 | Versioned release | Not published |
 
 See [testing evidence](docs/TESTING.md), [release blockers](docs/RELEASE-BLOCKERS.md) and [roadmap](ROADMAP.md).
+
+## License
+
+The newly developed project code and accompanying original documentation are available under the [MIT License](LICENSE), copyright (c) 2026 Brajesh Kumar. Third-party dependencies retain their own licenses. The license does not cover the supplied original manuscript, original notebook or dataset, which are not redistributed here. See [licensing scope](docs/LICENSING.md).
 
 ## Maintainer and provenance
 
