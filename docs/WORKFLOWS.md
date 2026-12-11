@@ -14,7 +14,7 @@ Enable Pages under repository Settings > Pages > Build and deployment > Source >
 Dependabot is configured for weekly pip and GitHub Actions updates. Review changes and test before merging. This is not a vulnerability scan or a guarantee of secure dependencies.
 
 ## Additional security checks
-CodeQL runs static analysis of Python, JavaScript/TypeScript and GitHub Actions workflows. The separate secret detection workflow checks Git history using Gitleaks v3, with PR comments and SARIF artifact uploads disabled. Both workflows use restricted permissions; CodeQL grants security-events write only to the analysis job. These checks were configured after the successful dependency audit at commit 66c4622; their conclusions must be verified independently. Native GitHub secret-scanning alerts and push-protection settings require repository administrative access.
+CodeQL runs static analysis of Python, JavaScript/TypeScript and GitHub Actions workflows. The separate secret detection workflow uses the Gitleaks 8.30.1 CLI container with a read-only repository mount, full checkout, explicit all-reachable-history scan, redacted output and no container network access. It does not post PR comments or upload reports. The initial event-scoped Gitleaks action passed, but was replaced because its push log showed a single-commit scan; the full-history run must be independently verified. Both workflows use restricted permissions; CodeQL grants security-events write only to the analysis job. These checks were configured after the successful dependency audit at commit 66c4622; their conclusions must be verified independently. Native GitHub secret-scanning alerts and push-protection settings require repository administrative access.
 
 ## Local commands
 ```sh
