@@ -1,0 +1,11 @@
+data/*
+!data/README.md
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+*.joblib
+*.pkl
+reports/generated/
