@@ -16,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="https://brajesh31-dev.github.io/HeartAttack-Prediction-Lab/">Research showcase</a> ·
   <a href="#overview">Overview</a> ·
   <a href="#notebook-collection">Notebooks</a> ·
   <a href="#recorded-research-results">Results</a> ·
@@ -218,14 +219,16 @@ HeartAttack-Prediction-Lab/
 | Notebook implementation | Six notebooks present |
 | Core local experiments | Previously recorded as executed |
 | Full committed notebook execution | Passed on fictional data; authorized-data run pending |
-| CI and automated smoke suite | Passed on commit 23ee353; subsequent changes require recheck |
-| Dependency audit | No known vulnerabilities found on commit 23ee353 |
+| CI and automated smoke suite | Passed on deployed commit 452a057; subsequent changes require recheck |
+| Dependency audit | No known vulnerabilities found on 452a057 |
+| CodeQL analysis | Python, JavaScript and Actions jobs passed; native alerts require review |
+| Full-history secret detection | 87 commits scanned, no leaks detected on 452a057 |
 | Independent clinical validation | Not established |
-| Research showcase | Implemented; local Chromium checks passed; live deployment pending |
+| Research showcase | GitHub Pages deployment passed; independent live access unverified |
 | Original source permissions | Unresolved |
 | Versioned release | Not published |
 
-See [Research CI](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/actions/runs/48773205522), [dependency audit](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/actions/runs/48773205754), [testing evidence](docs/TESTING.md), [release blockers](docs/RELEASE-BLOCKERS.md) and [roadmap](ROADMAP.md).
+See [Pages deployment](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/actions/runs/48775200373), [CodeQL](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/actions/runs/48775200365), [secret detection](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/actions/runs/48775200343), [Research CI](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/actions/runs/48775200392), [dependency audit](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/actions/runs/48775200379), [testing evidence](docs/TESTING.md), [release blockers](docs/RELEASE-BLOCKERS.md) and [roadmap](ROADMAP.md).
 
 ## License
 
