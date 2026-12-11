@@ -42,7 +42,7 @@ jobs:
           cp assets/charts/model-comparison.svg assets/charts/feature-ablation.svg _site/assets/charts/
           printf '%s\n' '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HeartAttack Prediction Lab</title><meta http-equiv="refresh" content="0;url=site/"></head><body><a href="site/">Open HeartAttack Prediction Lab</a></body></html>' > _site/index.html
           touch _site/.nojekyll
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
   deploy:
