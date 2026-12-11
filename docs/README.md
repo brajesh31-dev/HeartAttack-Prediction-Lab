@@ -22,6 +22,10 @@
 
 ## Operations
 - [Testing](TESTING.md)
+- [GitHub workflows](WORKFLOWS.md)
+- [Licensing scope](LICENSING.md)
+- [Release process](RELEASE_PROCESS.md)
+- [FAQ](FAQ.md)
 - [Privacy](PRIVACY.md)
 - [Release blockers](RELEASE-BLOCKERS.md)
 - [Contribution guide](../CONTRIBUTING.md)
