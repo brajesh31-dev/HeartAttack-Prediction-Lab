@@ -23,6 +23,7 @@
 ## Operations
 - [Testing](TESTING.md)
 - [GitHub workflows](WORKFLOWS.md)
+- [SEO and discoverability](SEO.md)
 - [Licensing scope](LICENSING.md)
 - [Release process](RELEASE_PROCESS.md)
 - [FAQ](FAQ.md)
