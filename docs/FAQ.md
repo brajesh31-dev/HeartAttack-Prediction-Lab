@@ -25,4 +25,4 @@ No clinical or patient-specific use is intended. No fitted model is released.
 They are generated locally and must be reviewed for disclosure risks. See reports/README.md.
 
 ## Is the project released under MIT?
-No blanket license has been applied. Original source materials require independent permission verification.
+Yes, the newly developed project code and original documentation are MIT-licensed under Brajesh Kumar. The supplied original materials are excluded and require independent permission verification. See [licensing scope](LICENSING.md).
