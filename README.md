@@ -38,7 +38,7 @@ The newly implemented experiments use the supplied CSV's binary `Result` label. 
 |---:|---:|---:|---:|
 | 1,319 | 8 | 9 | 6 |
 
-The counts and scores on this page come from the repository's recorded local experiments. End-to-end execution of the committed notebooks and independent cohort validation are outstanding.
+The counts and scores on this page come from the repository's recorded local experiments. All six notebooks passed end-to-end fictional-data CI on commit 23ee353; full authorized-data execution and independent cohort validation remain outstanding.
 
 ## Research objectives
 
@@ -176,7 +176,7 @@ python -m pip check
 python -m jupyter lab
 ```
 
-Place an authorized local copy of `Heart_Attack_Risk_Levels_Dataset.csv` under `data/`. Run the notebooks in numeric order using a fresh kernel for each. The public repository does not supply this file. Dependency ranges are not a complete lockfile; clean environment verification is pending.
+Place an authorized local copy of `Heart_Attack_Risk_Levels_Dataset.csv` under `data/`. Run the notebooks in numeric order using a fresh kernel for each. The public repository does not supply this file. Dependency ranges are not a complete lockfile; a clean Python 3.11 CI installation and pip check passed on commit 23ee353. Subsequent changes require fresh checks.
 
 [Installation guide](docs/INSTALLATION.md) · [Reproducibility checklist](docs/REPRODUCIBILITY.md)
 
@@ -217,14 +217,15 @@ HeartAttack-Prediction-Lab/
 |---|---|
 | Notebook implementation | Six notebooks present |
 | Core local experiments | Previously recorded as executed |
-| Full committed notebook execution | Pending |
-| CI and automated regression suite | Pending |
+| Full committed notebook execution | Passed on fictional data; authorized-data run pending |
+| CI and automated smoke suite | Passed on commit 23ee353; subsequent changes require recheck |
+| Dependency audit | No known vulnerabilities found on commit 23ee353 |
 | Independent clinical validation | Not established |
-| Research showcase | Planned |
+| Research showcase | Implemented; local Chromium checks passed; live deployment pending |
 | Original source permissions | Unresolved |
 | Versioned release | Not published |
 
-See [testing evidence](docs/TESTING.md), [release blockers](docs/RELEASE-BLOCKERS.md) and [roadmap](ROADMAP.md).
+See [Research CI](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/actions/runs/48773205522), [dependency audit](https://github.com/brajesh31-dev/HeartAttack-Prediction-Lab/actions/runs/48773205754), [testing evidence](docs/TESTING.md), [release blockers](docs/RELEASE-BLOCKERS.md) and [roadmap](ROADMAP.md).
 
 ## License
 
