@@ -25,8 +25,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/configure-pages@v5
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - run: python scripts/check_links.py
@@ -38,11 +40,12 @@ jobs:
         run: |
           mkdir -p _site/site _site/assets/branding _site/assets/charts
           cp site/index.html site/styles.css site/app.js _site/site/
-          cp assets/branding/logo.svg _site/assets/branding/
+          cp assets/branding/logo.svg assets/branding/banner.svg _site/assets/branding/
+          cp site/sitemap.xml _site/sitemap.xml
           cp assets/charts/model-comparison.svg assets/charts/feature-ablation.svg _site/assets/charts/
           printf '%s\n' '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HeartAttack Prediction Lab</title><meta http-equiv="refresh" content="0;url=site/"></head><body><a href="site/">Open HeartAttack Prediction Lab</a></body></html>' > _site/index.html
           touch _site/.nojekyll
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
   deploy:
@@ -54,4 +57,4 @@ jobs:
     steps:
       - name: Deploy
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
