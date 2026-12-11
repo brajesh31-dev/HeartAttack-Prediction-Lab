@@ -13,6 +13,9 @@ Enable Pages under repository Settings > Pages > Build and deployment > Source >
 ## Dependencies
 Dependabot is configured for weekly pip and GitHub Actions updates. Review changes and test before merging. This is not a vulnerability scan or a guarantee of secure dependencies.
 
+## Additional security checks
+CodeQL runs static analysis of Python, JavaScript/TypeScript and GitHub Actions workflows. The separate secret detection workflow checks Git history using Gitleaks v3, with PR comments and SARIF artifact uploads disabled. Both workflows use restricted permissions; CodeQL grants security-events write only to the analysis job. These checks were configured after the successful dependency audit at commit 66c4622; their conclusions must be verified independently. Native GitHub secret-scanning alerts and push-protection settings require repository administrative access.
+
 ## Local commands
 ```sh
 python -m pip install -r requirements.txt -r requirements-dev.txt
