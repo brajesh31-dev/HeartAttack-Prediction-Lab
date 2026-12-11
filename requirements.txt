@@ -2,6 +2,6 @@ pandas>=2.0,<3
 scikit-learn>=1.4,<2
 matplotlib>=3.8,<4
 jupyterlab>=4.6.7,<5
-imbalanced-learn==0.14.1
+imbalanced-learn==0.14.2
 shap==0.50.0
 numpy>=2,<3
