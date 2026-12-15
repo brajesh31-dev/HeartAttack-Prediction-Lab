@@ -13,4 +13,16 @@ The previous local experiment records identify pandas 2.2.3, scikit-learn 1.8.0,
 7. Inspect chart outputs and confirm no patient-level records or fitted models are added to Git.
 
 ## Reproduction standard
-Full notebook execution is still pending. Matching a previously recorded number does not independently validate the dataset or model. Any discrepancy must be logged rather than overwritten. Keep run date, commands, environment, warnings and output hashes in a private run record. The original manuscript uses a different target and dataset filename, and its experiments have not been reproduced.
+Reproduction of the recorded private-data research remains separate from CI. The automated suite executes the notebooks on fictional rows and must not be treated as an independent reproduction on the supplied records. Matching a previously recorded number does not independently validate the dataset or model. Any discrepancy must be logged rather than overwritten. Keep run date, commands, environment, warnings and output hashes in a private run record. The original manuscript uses a different target and dataset filename, and its experiments have not been reproduced.
+
+
+## What can be reproduced without data
+
+Use the [installation instructions](INSTALLATION.md) and the testing environment to check source notebook execution on the generated fixture:
+
+```sh
+python -m pip check
+python scripts/check_notebooks.py
+```
+
+The check runs the authored notebooks against synthetic examples and enforces repository boundaries. Make this the first step when reporting a build or notebook error. The only evidence to publish is the dependency versions, commit, commands, test result, and a reproducible fixture or redacted error. Do not publish the original archive, local source CSV, individual predictions, sensitive charts or a fitted model. A passing run verifies the research workflow mechanically; it makes no claim about clinical accuracy or the quantitative result on the restricted dataset.
