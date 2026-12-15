@@ -33,3 +33,5 @@
 - [Security](../SECURITY.md)
 
 This is a notebook-first experimental research project. The supplied manuscript, dataset and original notebook are not redistributed. No clinical decision support or fitted model is offered.
+
+[Dependency proposal review](DEPENDENCY-REVIEW.md) covers interpreter constraints and workflow upgrades.
