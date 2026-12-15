@@ -21,7 +21,8 @@
   <a href="#notebook-collection">Notebooks</a> ·
   <a href="#recorded-research-results">Results</a> ·
   <a href="#getting-started">Installation</a> ·
-  <a href="docs/README.md">Documentation</a>
+  <a href="docs/README.md">📚 Documentation</a> ·
+  <a href="docs/REPRODUCIBILITY.md#what-can-be-reproduced-without-data">🧪 Synthetic verification</a>
 </p>
 
 > [!IMPORTANT]
